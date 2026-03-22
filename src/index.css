@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-hulk-green: #4CAF50;
+  --color-hulk-dark: #2E7D32;
+  --color-interval-time: #1976D2;
+  --color-interval-reps: #E65100;
+  --color-interval-repeat: #7B1FA2;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
